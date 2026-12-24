@@ -67,9 +67,9 @@ irm https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/inst
 
 <div align="center">
 
-| 1. Instant Wake Call | 2. `0 ms` App & Tab Switching |
+| 1. Instant Wake Call *(Blender Animation)* | 2. `0 ms` App & Tab Switching |
 |---|---|
-| ![The Wake Call](assets/showcase-1-wake.jpg) | ![0 ms Instant Switching](assets/showcase-2-switch.jpg) |
+| [![The Wake Call — Blender Animation](assets/showcase-1-wake.jpg)](https://nick-voice.pages.dev/assets/the-wake-call.mp4)<br />**[▶ Play Blender animation (MP4)](https://nick-voice.pages.dev/assets/the-wake-call.mp4)** | ![0 ms Instant Switching](assets/showcase-2-switch.jpg) |
 | **3. Calm Type Mode Dictation** | **4. Media Control & Pro Deck** |
 | ![Calm Type Mode Dictation](assets/showcase-3-dictation.jpg) | ![Media Control & Pro Command Deck](assets/showcase-4-pro-deck.jpg) |
 

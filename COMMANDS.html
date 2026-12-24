@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nick — 0 ms Voice Command Sheet</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --card: #161923;
+    --card-border: rgba(255, 255, 255, 0.09);
+    --text: #f1f3f8;
+    --muted: #9aa3b8;
+    --accent: #6c8cff;
+    --green: #34d399;
+    --amber: #f5b041;
+    --chip: rgba(108, 140, 255, 0.14);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 28px 20px 60px;
+    background: radial-gradient(circle at top, #171b2b 0%, var(--bg) 52%);
+    color: var(--text);
+    font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+    line-height: 1.45;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; }
+  .dot { color: var(--accent); }
+  .sub { color: var(--muted); font-size: 14px; margin-top: 4px; }
+  .badge {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 600;
+    margin-left: 8px;
+  }
+  .search {
+    width: 100%;
+    max-width: 340px;
+    padding: 11px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--card-border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 14px;
+    outline: none;
+  }
+  .search:focus { border-color: var(--accent); }
+  .quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+  .pill {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .pill strong { color: var(--text); }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+    gap: 16px;
+  }
+  section.card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 16px 18px;
+  }
+  section.card h2 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    color: var(--accent);
+    letter-spacing: 0.01em;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  tr + tr td { border-top: 1px solid rgba(255, 255, 255, 0.05); }
+  td { padding: 8px 6px 8px 0; vertical-align: top; }
+  td:first-child { width: 47%; padding-right: 12px; color: var(--text); font-weight: 500; }
+  td:last-child { color: var(--muted); }
+  code {
+    background: rgba(255, 255, 255, 0.07);
+    color: #dfe6ff;
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-family: "Cascadia Code", Consolas, monospace;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  code:hover { background: var(--chip); }
+  .warn { color: var(--amber); font-weight: 600; font-size: 11px; }
+  .ok { color: var(--green); font-weight: 600; }
+  .tier-free, .tier-pro {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+  .tier-free {
+    background: rgba(52, 211, 153, 0.14);
+    color: var(--green);
+    border: 1px solid rgba(52, 211, 153, 0.35);
+  }
+  .tier-pro {
+    background: rgba(245, 176, 65, 0.15);
+    color: var(--amber);
+    border: 1px solid rgba(245, 176, 65, 0.45);
+  }
+  footer {
+    margin-top: 26px;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  .hidden { display: none !important; }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1><span class="dot">●</span> Nick <span class="badge">0 ms Mode</span></h1>
+      <div class="sub">Say <strong>"Nick"</strong>, pause a hair, then say any command below. Click any command chip to copy it.</div>
+    </div>
+    <input id="q" class="search" type="search" placeholder="Search commands (e.g. youtube, click, glass)…" autofocus />
+  </header>
+
+  <div class="quick">
+    <div class="pill"><strong>Ctrl + Alt + N</strong> — Open / close pill</div>
+    <div class="pill"><strong>Ctrl + Alt + P</strong> — Pause / Resume Nick</div>
+    <div class="pill"><strong>⏸</strong> button — Full pause until resumed</div>
+    <div class="pill"><strong>Wispr Flow</strong> — Hands-free via <code>Ctrl + Win + Space</code></div>
+    <div class="pill"><span class="tier-free">FREE</span> Core · <span class="tier-pro">PRO</span> ₹299 / $4 Lifetime (click <code>Try</code> in ⚙)</div>
+    <div class="pill"><span class="ok">0 GB VRAM</span> · Local &amp; instant</div>
+  </div>
+
+  <div class="grid" id="grid">
+    <section class="card">
+      <h2>App Switching</h2>
+      <table>
+        <tr><td><code>switch 1</code> … <code>switch 9</code> <span class="tier-free">FREE</span></td><td>Switches to the Nth open app shown in the pill strip</td></tr>
+        <tr><td><code>switch to</code> / <code>switch two</code> <span class="tier-free">FREE</span></td><td>Switches to open app <strong>#2</strong></td></tr>
+        <tr><td><code>switch back</code> / <code>back</code> <span class="tier-pro">PRO</span></td><td>Returns to previous window (works even after restart via Z-order)</td></tr>
+        <tr><td><code>open Chrome</code> / <code>open ChatGPT</code> <span class="tier-free">FREE</span></td><td>Focuses running app or launches it from Start Menu</td></tr>
+        <tr><td><code>go to Antigravity</code> / <code>return to Chrome</code> <span class="tier-free">FREE</span></td><td>Focuses that app directly</td></tr>
+        <tr><td><code>open Settings</code> / <code>Calculator</code> / <code>Notepad</code> <span class="tier-free">FREE</span></td><td>Opens built-in Windows apps</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Browser Tabs</h2>
+      <table>
+        <tr><td><code>1</code> … <code>9</code> (just the number) <span class="tier-free">FREE</span></td><td>Jumps straight to browser tab 1–9</td></tr>
+        <tr><td><code>first tab</code> … <code>ninth tab</code> <span class="tier-free">FREE</span></td><td>Switches to that tab number</td></tr>
+        <tr><td><code>next tab</code> / <code>previous tab</code> / <code>last tab</code> <span class="tier-free">FREE</span></td><td>Moves across tabs</td></tr>
+        <tr><td><code>new tab</code> / <code>reopen tab</code> <span class="tier-free">FREE</span></td><td>Opens or restores a tab</td></tr>
+        <tr><td><code>close tab</code> <span class="warn">CONFIRM</span> <span class="tier-free">FREE</span></td><td>Asks before closing the current tab</td></tr>
+        <tr><td><code>YouTube tab</code> / <code>Gmail tab</code> <span class="tier-free">FREE</span></td><td>Finds &amp; focuses matching tab across browser windows</td></tr>
+        <tr><td><code>list tabs</code> <span class="tier-free">FREE</span></td><td>Shows all open tabs in a floating note</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Page Button Clicker (0 ms UIA)</h2>
+      <table>
+        <tr><td><code>download</code> / <code>click download</code> <span class="tier-pro">PRO</span></td><td>Clicks the visible Download button/link in the active tab</td></tr>
+        <tr><td><code>click &lt;label&gt;</code> / <code>press &lt;label&gt;</code> <span class="tier-pro">PRO</span></td><td>Auto-hides pill and clicks matching button, link, or tab (e.g. <code>click AI mode</code>, <code>click News</code>)</td></tr>
+        <tr><td><code>click delete</code> / <code>buy</code> / <code>pay</code> / <code>submit</code> <span class="warn">CONFIRM</span> <span class="tier-pro">PRO</span></td><td>Safety gate pops Confirm/Cancel before clicking</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>YouTube &amp; Media</h2>
+      <table>
+        <tr><td><code>home</code> / <code>youtube home</code> <span class="tier-pro">PRO</span></td><td>Clicks the YouTube logo (instant SPA refresh)</td></tr>
+        <tr><td><code>search for &lt;q&gt; on YouTube</code> <span class="tier-pro">PRO</span></td><td>Reuses open YouTube tab and searches (strips "for")</td></tr>
+        <tr><td><code>play the first video</code> / <code>first video</code> <span class="tier-pro">PRO</span></td><td>Opens the 1st–9th video result</td></tr>
+        <tr><td><code>fullscreen</code> / <code>captions</code> <span class="tier-pro">PRO</span></td><td>Toggles fullscreen (<code>f</code>) or captions (<code>c</code>)</td></tr>
+        <tr><td><code>skip forward</code> / <code>rewind</code> <span class="tier-pro">PRO</span></td><td>Jumps +10s (<code>l</code>) or −10s (<code>j</code>)</td></tr>
+        <tr><td><code>play</code> / <code>pause</code> / <code>next track</code> <span class="tier-pro">PRO</span></td><td>Media playback control</td></tr>
+        <tr><td><code>go back</code> / <code>browser back</code> <span class="tier-pro">PRO</span></td><td>Browser Back (<code>Alt + Left</code>)</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Typing, Search &amp; Clipboard</h2>
+      <table>
+        <tr><td><code>type &lt;text&gt;</code> / <code>Type. &lt;text&gt;</code> <span class="tier-pro">PRO</span></td><td>Types into active app — auto-Enter in ChatGPT, Gemini, Antigravity, Chrome &amp; YouTube (no Enter in editors)</td></tr>
+        <tr><td><code>type</code> (bare) / <code>tie</code> <span class="tier-pro">PRO</span></td><td>Two-step relaxed dictation (<strong>3.0s pause OK, up to 45s</strong>)</td></tr>
+        <tr><td><code>clip &lt;text&gt;</code> / bare <code>clip</code> <span class="tier-pro">PRO</span></td><td>Copies text straight to clipboard (two-step gets 3.0s pause OK)</td></tr>
+        <tr><td><code>paste</code> / <code>paste that</code> <span class="tier-free">FREE</span></td><td>Pastes real clipboard (never Wispr's temporary "Paste" word)</td></tr>
+        <tr><td><code>copy</code> / <code>select all</code> <span class="tier-free">FREE</span></td><td><code>Ctrl + C</code> / <code>Ctrl + A</code></td></tr>
+        <tr><td><code>search &lt;query&gt;</code> <span class="tier-pro">PRO</span></td><td>Searches YouTube if on YouTube, else Google</td></tr>
+        <tr><td><code>type &lt;q&gt; in ChatGPT</code> / <code>ask Gemini &lt;q&gt;</code> <span class="tier-pro">PRO</span></td><td>Focuses the app, pastes, and presses Enter</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Appearance, Sound, Scroll &amp; System</h2>
+      <table>
+        <tr><td><code>transparent</code> / <code>transparency</code> / <code>glass</code> <span class="tier-pro">PRO</span></td><td>50% frosted glass (text stays crisp, saved in config)</td></tr>
+        <tr><td><code>full transparent</code> / <code>transparent full</code> <span class="tier-pro">PRO</span></td><td>Max frosted glass (18% floor — never invisible)</td></tr>
+        <tr><td><code>solid</code> <span class="tier-pro">PRO</span></td><td>Back to solid 0% background</td></tr>
+        <tr><td><code>minimal mode</code> / <code>full mode</code> <span class="tier-pro">PRO</span></td><td>Compact capsule or full layout</td></tr>
+        <tr><td><code>theme blue</code> / <code>emerald</code> / <code>amber</code> / <code>mono</code> <span class="tier-pro">PRO</span></td><td>Changes accent color and glass tint</td></tr>
+        <tr><td><code>sound 20</code> … <code>sound 100</code> / <code>mute</code> / <code>unmute</code> <span class="tier-pro">PRO</span></td><td>Exact volume %, mute, or unmute</td></tr>
+        <tr><td><code>scroll up</code> / <code>scroll down</code> / <code>top</code> / <code>bottom</code> <span class="tier-free">FREE</span></td><td>Smooth scroll or jump to page ends</td></tr>
+        <tr><td><code>refresh tab</code> <span class="tier-free">FREE</span></td><td>Reloads active tab (<code>Ctrl + R</code>)</td></tr>
+        <tr><td><code>screenshot</code> / <code>snip</code> / <code>lock screen</code> <span class="tier-pro">PRO</span></td><td>Full screenshot, Snipping Tool, or lock PC</td></tr>
+        <tr><td><code>repeat</code> / <code>again</code> <span class="tier-pro">PRO</span></td><td>Repeats the last safe voice command</td></tr>
+        <tr><td><code>minimize</code> / <code>maximize</code> / <code>snap left</code> / <code>close</code> <span class="warn">CONFIRM</span> <span class="tier-free">FREE</span></td><td>Window controls</td></tr>
+        <tr><td><code>pause nick</code> / <code>stop listening</code> / <code>cancel</code> <span class="tier-free">FREE</span></td><td>Full pause (resume via <code>Ctrl+Alt+P</code>) or silent dismiss</td></tr>
+      </table>
+    </section>
+  </div>
+
+  <footer>
+    Tip: While Wispr Flow is actively listening (<code>Caps Lock</code> or <code>Ctrl+Win+Space</code>), Nick automatically suppresses wake words so it never hijacks dictation.
+  </footer>
+</div>
+
+<script>
+  const q = document.getElementById('q');
+  const cards = [...document.querySelectorAll('section.card')];
+  q.addEventListener('input', () => {
+    const term = q.value.trim().toLowerCase();
+    for (const card of cards) {
+      const rows = [...card.querySelectorAll('tr')];
+      let any = false;
+      for (const r of rows) {
+        const match = !term || r.textContent.toLowerCase().includes(term);
+        r.classList.toggle('hidden', !match);
+        if (match) any = true;
+      }
+      card.classList.toggle('hidden', !any);
+    }
+  });
+  document.addEventListener('click', (e) => {
+    if (e.target.tagName === 'CODE') {
+      navigator.clipboard?.writeText(e.target.textContent);
+      const old = e.target.style.background;
+      e.target.style.background = 'rgba(52,211,153,0.35)';
+      setTimeout(() => { e.target.style.background = old; }, 350);
+    }
+  });
+</script>
+</body>
+</html>

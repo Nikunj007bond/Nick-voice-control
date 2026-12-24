@@ -42,5 +42,6 @@ Tell the user:
 - Website: https://nick-voice.pages.dev
 - Latest Release: https://github.com/Nikunj007bond/Nick-voice-control/releases/latest
 - Free vs Pro Guide: https://github.com/Nikunj007bond/Nick-voice-control/blob/main/PLANS.md
+- What is Nick? (Video): https://www.youtube.com/watch?v=n8GyCL1M2XI
 - Demo Video: https://youtu.be/UKImv8qLb3Y
 - Support: bondnikunj@gmail.com

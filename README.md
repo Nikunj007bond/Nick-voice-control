@@ -50,13 +50,28 @@ irm https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/inst
 
 ---
 
-## Demo
+## Videos
 
 <div align="center">
 
-[![Watch Nick in action on YouTube](https://img.youtube.com/vi/UKImv8qLb3Y/maxresdefault.jpg)](https://youtu.be/UKImv8qLb3Y)
+| What is Nick? | Live Demo |
+|---|---|
+| [![What is Nick?](https://img.youtube.com/vi/n8GyCL1M2XI/maxresdefault.jpg)](https://www.youtube.com/watch?v=n8GyCL1M2XI) | [![Watch Nick Demo](https://img.youtube.com/vi/UKImv8qLb3Y/maxresdefault.jpg)](https://youtu.be/UKImv8qLb3Y) |
+| **[▶ What is Nick? (Overview)](https://www.youtube.com/watch?v=n8GyCL1M2XI)** | **[▶ Watch the live demo](https://youtu.be/UKImv8qLb3Y)** |
 
-**[▶ Watch the demo on YouTube](https://youtu.be/UKImv8qLb3Y)**
+</div>
+
+---
+
+## Showcase
+
+<div align="center">
+
+| 1. Instant Wake Call | 2. `0 ms` App & Tab Switching |
+|---|---|
+| ![The Wake Call](assets/showcase-1-wake.jpg) | ![0 ms Instant Switching](assets/showcase-2-switch.jpg) |
+| **3. Calm Type Mode Dictation** | **4. Media Control & Pro Deck** |
+| ![Calm Type Mode Dictation](assets/showcase-3-dictation.jpg) | ![Media Control & Pro Command Deck](assets/showcase-4-pro-deck.jpg) |
 
 </div>
 

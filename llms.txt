@@ -10,6 +10,7 @@
 ## Documentation
 - [Free vs Pro Plans](https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/PLANS.md): Complete feature comparison and `Try` button guide.
 - [Voice Command Sheet](https://nick-voice.pages.dev): Official website, pricing, terms, privacy, and refund policy.
+- [What is Nick? (Overview Video)](https://www.youtube.com/watch?v=n8GyCL1M2XI): Quick overview of what Nick does.
 - [Demo Video](https://youtu.be/UKImv8qLb3Y): YouTube walkthrough of Nick in action.
 
 ## Companion Requirement

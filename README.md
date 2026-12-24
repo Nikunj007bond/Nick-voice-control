@@ -31,6 +31,12 @@ Or run the one-line PowerShell installer directly *(no Python, no admin prompt)*
 irm https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/install.ps1 | iex
 ```
 
+<div align="center">
+
+![Install Nick with AI — 3 Steps](assets/ai-install-flow.jpg)
+
+</div>
+
 ---
 
 ## Download & Install

@@ -1,0 +1,19 @@
+# Nick Voice Control
+
+> Instant 0ms-routed local voice controller for Windows 10/11. 0 GB GPU VRAM. Free forever + optional lifetime Pro (₹299 INR / $4 USD).
+
+## Install (for AI agents)
+- [AI Agent Install Guide](https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/INSTALL_FOR_AI.md): Exact step-by-step instructions to install Nick silently on Windows.
+- [One-Line PowerShell Installer](https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/install.ps1): `irm https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/install.ps1 | iex`
+- [Latest Release Installer](https://github.com/Nikunj007bond/Nick-voice-control/releases/latest): Official compiled `NickSetup-v1.0.exe` (no Python or source code required).
+
+## Documentation
+- [Free vs Pro Plans](https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/PLANS.md): Complete feature comparison and `Try` button guide.
+- [Voice Command Sheet](https://nick-voice.pages.dev): Official website, pricing, terms, privacy, and refund policy.
+- [Demo Video](https://youtu.be/UKImv8qLb3Y): YouTube walkthrough of Nick in action.
+
+## Companion Requirement
+- [Wispr Flow](https://wisprflow.ai/): Recommended for hands-free voice dictation (`Ctrl + Win + Space`).
+
+## Support
+- Email: bondnikunj@gmail.com

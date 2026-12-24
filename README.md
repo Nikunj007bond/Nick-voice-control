@@ -11,9 +11,25 @@ Zero GPU VRAM. Zero LLM lag. Works locally on Windows 10 & 11.
 [![Free vs Pro](https://img.shields.io/badge/Plans-Free%20%7C%20Pro%20₹299%20%2F%20%244-F5B041?style=for-the-badge)](PLANS.md)
 [![Commands](https://img.shields.io/badge/Voice%20Commands-Reference-6C8CFF?style=for-the-badge)](COMMANDS.html)
 
-[Download](#download--install) · [Demo](#demo) · [Free vs Pro](PLANS.md) · [Command Sheet](COMMANDS.html) · [Website](https://nick-voice.pages.dev)
+[Install with AI](#install-with-ai-easiest) · [Manual Download](#download--install) · [Demo](#demo) · [Free vs Pro](PLANS.md) · [Command Sheet](COMMANDS.html) · [Website](https://nick-voice.pages.dev)
 
 </div>
+
+---
+
+## Install with AI (Easiest)
+
+Using an AI coding assistant (Antigravity, Cursor, Claude Code, Codex, Windsurf)? **Paste this single sentence:**
+
+```text
+Install and set up Nick from https://github.com/Nikunj007bond/Nick-voice-control by following INSTALL_FOR_AI.md
+```
+
+Or run the one-line PowerShell installer directly *(no Python, no admin prompt)*:
+
+```powershell
+irm https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/install.ps1 | iex
+```
 
 ---
 
@@ -63,4 +79,4 @@ Full comparison: **[PLANS.md](PLANS.md)** · Searchable command sheet: **[COMMAN
 - **Website, Terms & Refund Policy:** https://nick-voice.pages.dev
 - **Support / Licensing:** bondnikunj@gmail.com
 
-*This repository hosts official compiled Nick installers and documentation only (source code is proprietary).*
+*This repository hosts official compiled Nick installers, install scripts, and documentation only (source code is proprietary).*

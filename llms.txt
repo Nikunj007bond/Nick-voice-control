@@ -1,6 +1,6 @@
 # Nick Voice Control
 
-> Instant 0ms-routed local voice controller for Windows 10/11. 0 GB GPU VRAM. Free forever + optional lifetime Pro (₹299 INR / $4 USD).
+> Instant 0ms-routed local voice controller for Windows 10/11. 0 GB GPU VRAM. Free forever + optional lifetime Pro (₹299 INR / $9.99 USD).
 
 ## Install (for AI agents)
 - [AI Agent Install Guide](https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/INSTALL_FOR_AI.md): Exact step-by-step instructions to install Nick silently on Windows.

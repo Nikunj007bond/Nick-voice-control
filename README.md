@@ -80,7 +80,7 @@ irm https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/inst
 ## Free vs Pro
 
 - **Free Forever:** App launch & numbered switching (`1–9`), window controls & snapping, browser tabs + tab finder, `copy` / `paste` / `select all`, `refresh`, scrolling, `pause nick`, `help`.
-- **Pro Lifetime (₹299 INR in India / $4 USD Global · 1 PC):** Full YouTube & media suite (`home`, video picker, play/pause, volume, mute, back), Google & YouTube web search, `0 ms` page button clicker (`download`, `click …`), calm `Type` & `Clip` dictation, `switch back`, `repeat`, `screenshot`, `snip`, `lock screen`, frosted glass themes & minimal capsule.
+- **Pro Lifetime (₹299 INR in India / $9.99 USD Global · 1 PC):** Full YouTube & media suite (`home`, video picker, play/pause, volume, mute, back), Google & YouTube web search, `0 ms` page button clicker (`download`, `click …`), calm `Type` & `Clip` dictation, `switch back`, `repeat`, `screenshot`, `snip`, `lock screen`, frosted glass themes & minimal capsule.
 - **Try Pro before buying:** Open **⚙ Settings → License** inside Nick and click **`Try`** for 1 free Pro voice command anytime.
 
 Full comparison: **[PLANS.md](PLANS.md)** · Searchable command sheet: **[COMMANDS.html](COMMANDS.html)**

@@ -8,7 +8,7 @@ Start free forever for core desktop & tab control. Upgrade once for lifetime acc
 
 | | **Free** | **Pro (Lifetime)** |
 |---|---|---|
-| **Price** | **₹0 / \$0 forever** | **₹299 INR** *(India)* · **\$4 USD** *(Global)* |
+| **Price** | **₹0 / \$0 forever** | **₹299 INR** *(India)* · **\$9.99 USD** *(Global)* |
 | **License** | No key needed | One-time payment · **1 PC** · Offline Ed25519 key |
 | **Try before buying** | — | Click **`Try`** in **⚙ → License** for **1 free Pro command** |
 

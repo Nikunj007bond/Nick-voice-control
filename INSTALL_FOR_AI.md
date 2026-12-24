@@ -36,7 +36,7 @@ Tell the user:
 1. Say **`"Nick"`**, pause briefly, then say a command (e.g. `"open Chrome"`, `"next tab"`, `"scroll down"`).
 2. **`Ctrl + Alt + N`** toggles the pill · **`Ctrl + Alt + P`** pauses/resumes Nick.
 3. Open **`Documents\Nick Commands.html`** for the full searchable command sheet.
-4. **Free vs Pro:** Core app/tab/window/scroll commands are free forever. Click **`⚙ → License → Try`** to test any 1 Pro command free (YouTube, media, volume, search, Type/Clip, page clicker, `switch back`, `repeat`, screenshot, lock, glass themes), or **`★ Pro`** to unlock lifetime (₹299 INR / $4 USD).
+4. **Free vs Pro:** Core app/tab/window/scroll commands are free forever. Click **`⚙ → License → Try`** to test any 1 Pro command free (YouTube, media, volume, search, Type/Clip, page clicker, `switch back`, `repeat`, screenshot, lock, glass themes), or **`★ Pro`** to unlock lifetime (₹299 INR / $9.99 USD).
 
 ## Useful Links
 - Website: https://nick-voice.pages.dev

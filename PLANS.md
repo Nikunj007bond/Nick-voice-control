@@ -8,7 +8,7 @@ Start free forever for core desktop & tab control. Upgrade once for lifetime acc
 
 | | **Free** | **Pro (Lifetime)** |
 |---|---|---|
-| **Price** | **₹0 / \$0 forever** | **₹299 INR** *(India)* · **\$9.99 USD** *(Global)* |
+| **Plan** | **Free forever** | **One-time lifetime** *(see price inside app)* |
 | **License** | No key needed | One-time payment · **1 PC** · Offline Ed25519 key |
 | **Try before buying** | — | Click **`Try`** in **⚙ → License** for **1 free Pro command** |
 
@@ -58,13 +58,13 @@ Want to test a Pro command before paying?
 2. Click **`Try`** (the pill shows a subtle **`1 TRY`** badge).
 3. Speak **any single Pro command** — Nick runs it immediately, then switches back to Free until you click **`Try`** again (Free commands won't waste it).
 
-*(You can upgrade anytime via **`★ Pro`** on the Nick pill. In India, scan the Razorpay UPI QR for **₹299** and Nick unlocks automatically within ~3 seconds with the **Nick Pro Unlocked!** celebration screen.)*
+*(You can upgrade anytime via **`★ Pro`** on the Nick pill. Scan the Razorpay QR or open checkout to complete your one-time purchase and Nick unlocks automatically within ~3 seconds with the **Nick Pro Unlocked!** celebration screen.)*
 
 ---
 
 ## Upgrading & Managing Your License
 
-- **Automatic activation (India ₹299):** Click **`★ Pro`** → scan the Razorpay QR with your phone camera (or click **Open checkout in browser**) → complete payment → Nick unlocks automatically.
+- **Automatic activation:** Click **`★ Pro`** → scan the Razorpay QR with your phone camera (or click **Open checkout in browser**) → complete payment → Nick unlocks automatically.
 - **Manual key activation:** Paste your `NICK1.…` key in **`★ Pro`** or **⚙ Settings → License**.
 - **After upgrading:** The `★ Pro` button switches to a subtle gold **`PRO`** badge on the pill, and **Settings → License** shows a clean **`✓ Nick Pro · Lifetime Active`** card with a subtle **Remove license** option.
 - **Offline forever:** Once activated, your Ed25519 license is verified locally in `0 ms` with no internet connection required.

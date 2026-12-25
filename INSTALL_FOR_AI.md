@@ -28,7 +28,7 @@ What `install.ps1` does automatically:
 If `install.ps1` reports **Wispr Flow not detected**, tell the user to install it from `https://wisprflow.ai/` and sign in — Nick uses Wispr Flow's default hands-free trigger (`Ctrl + Win + Space`).
 
 ## 4. Verify Installation
-- Check `Get-Process -Name Nick` is running.
+- Check `Get-Process -Name Nick` is running *(if your agent shell kills child processes on exit, re-launch with `explorer.exe "$env:LOCALAPPDATA\Programs\Nick\Nick.exe"`)*.
 - Confirm `%LOCALAPPDATA%\Nick\nick.log` exists and shows `Status: Listening for "nick"` (first launch takes ~20–30 seconds to download the offline Vosk model).
 
 ## 5. Give the User a 4-Line Quick Start
@@ -36,7 +36,7 @@ Tell the user:
 1. Say **`"Nick"`**, pause briefly, then say a command (e.g. `"open Chrome"`, `"next tab"`, `"scroll down"`).
 2. **`Ctrl + Alt + N`** toggles the pill · **`Ctrl + Alt + P`** pauses/resumes Nick.
 3. Open **`Documents\Nick Commands.html`** for the full searchable command sheet.
-4. **Free vs Pro:** Core app/tab/window/scroll commands are free forever. Click **`⚙ → License → Try`** to test any 1 Pro command free (YouTube, media, volume, search, Type/Clip, page clicker, `switch back`, `repeat`, screenshot, lock, glass themes), or **`★ Pro`** to unlock lifetime (₹299 INR / $9.99 USD).
+4. **Free vs Pro:** Core app/tab/window/scroll commands are free forever. Click **`⚙ → License → Try`** to test any 1 Pro command free (YouTube, media, volume, search, Type/Clip, page clicker, `switch back`, `repeat`, screenshot, lock, glass themes), or **`★ Pro`** to unlock lifetime (see price inside the app).
 
 ## Useful Links
 - Website: https://nick-voice.pages.dev

@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
     One-line installer for Nick Voice Control (Windows 10/11).
     Downloads the official compiled NickSetup installer from GitHub Releases —
@@ -13,6 +13,8 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+$ProgressPreference = "SilentlyContinue"
+try { [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12 } catch {}
 $Repo = "Nikunj007bond/Nick-voice-control"
 $KnownV1Hash = "125BADCABD1F57112CB5D88491796288A075B3CE3A0B2380D5B1EED376568DFD"
 
@@ -60,7 +62,12 @@ New-Item -ItemType Directory -Force -Path $TempDir | Out-Null
 $InstallerPath = Join-Path $TempDir $Asset.name
 
 Write-Host "[..] Downloading $($Asset.name) ($([math]::Round($Asset.size / 1MB, 1)) MB)..." -ForegroundColor Cyan
-Invoke-WebRequest -Uri $Asset.browser_download_url -OutFile $InstallerPath -Headers $Headers -UseBasicParsing
+if (Get-Command curl.exe -ErrorAction SilentlyContinue) {
+    & curl.exe -fsSL -A "Nick-Installer/1.0" -o $InstallerPath $Asset.browser_download_url
+    if ($LASTEXITCODE -ne 0) { Invoke-WebRequest -Uri $Asset.browser_download_url -OutFile $InstallerPath -Headers $Headers -UseBasicParsing }
+} else {
+    Invoke-WebRequest -Uri $Asset.browser_download_url -OutFile $InstallerPath -Headers $Headers -UseBasicParsing
+}
 
 # 4. Integrity check for v1.0
 if ($Asset.name -eq "NickSetup-v1.0.exe") {

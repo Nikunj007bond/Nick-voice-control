@@ -14,7 +14,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 $Repo = "Nikunj007bond/Nick-voice-control"
-$KnownV1Hash = "A4F8846E4D05B628377CAB7355816B79CBF867D5EBF274ED790C7B0DDF59D9E8"
+$KnownV1Hash = "125BADCABD1F57112CB5D88491796288A075B3CE3A0B2380D5B1EED376568DFD"
 
 Write-Host ""
 Write-Host "=== Nick Voice Control Installer ===" -ForegroundColor Cyan

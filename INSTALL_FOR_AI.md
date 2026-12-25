@@ -17,7 +17,7 @@ irm https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/inst
 What `install.ps1` does automatically:
 1. Checks whether **Wispr Flow** is installed (warns with `https://wisprflow.ai/` if missing).
 2. Fetches the latest `NickSetup-*.exe` from `https://api.github.com/repos/Nikunj007bond/Nick-voice-control/releases/latest`.
-3. Verifies the SHA-256 checksum for `NickSetup-v1.0.exe` (`A4F8846E4D05B628377CAB7355816B79CBF867D5EBF274ED790C7B0DDF59D9E8`).
+3. Verifies the SHA-256 checksum for `NickSetup-v1.0.exe` (`125BADCABD1F57112CB5D88491796288A075B3CE3A0B2380D5B1EED376568DFD`).
 4. Runs the silent per-user installer (`/VERYSILENT /NORESTART /SUPPRESSMSGBOXES` — no admin UAC prompt required) into `%LOCALAPPDATA%\Programs\Nick\Nick.exe`.
 5. Saves the searchable **Command Sheet** to `Documents\Nick Commands.html` (and Desktop shortcut).
 6. Launches **Nick.exe** (first launch automatically downloads the ~40 MB offline Vosk wake-word model into `%LOCALAPPDATA%\Nick\models\`).

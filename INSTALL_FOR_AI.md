@@ -15,21 +15,27 @@ irm https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/inst
 ```
 
 What `install.ps1` does automatically:
-1. Checks whether **Wispr Flow** is installed (warns with `https://wisprflow.ai/` if missing).
-2. Fetches the latest `NickSetup-*.exe` from `https://api.github.com/repos/Nikunj007bond/Nick-voice-control/releases/latest`.
-3. Verifies the SHA-256 checksum for `NickSetup-v1.0.exe` (`125BADCABD1F57112CB5D88491796288A075B3CE3A0B2380D5B1EED376568DFD`).
+1. Checks whether **Wispr Flow** is installed (prints the `winget` command and `https://wisprflow.ai/` link if missing).
+2. Resolves the latest release via GitHub redirect *(~0.6s, avoids GitHub REST API rate limits; API fallback included)*.
+3. Downloads `NickSetup-v1.0.exe` via `curl.exe` with retries, live progress bar (in interactive terminals), and verified-cache reuse, then verifies SHA-256 (`125BADCABD1F57112CB5D88491796288A075B3CE3A0B2380D5B1EED376568DFD`).
 4. Runs the silent per-user installer (`/VERYSILENT /NORESTART /SUPPRESSMSGBOXES` — no admin UAC prompt required) into `%LOCALAPPDATA%\Programs\Nick\Nick.exe`.
 5. Saves the searchable **Command Sheet** to `Documents\Nick Commands.html` (and Desktop shortcut).
-6. Launches **Nick.exe** (first launch automatically downloads the ~40 MB offline Vosk wake-word model into `%LOCALAPPDATA%\Nick\models\`).
+6. Launches **Nick.exe** detached via `explorer.exe` (so it survives terminal / AI shell exit) and checks `%LOCALAPPDATA%\Nick\nick.log` for `Listening for "nick"`.
 
-*(Pass `-NoStartup` if the user doesn't want Nick to start with Windows, or download `NickSetup-v1.0.exe` directly from `https://github.com/Nikunj007bond/Nick-voice-control/releases/latest`.)*
+*(Optional flags when invoking via scriptblock: `-NoStartup`, `-NoLaunch`, `-InstallWispr`, `-KeepInstaller` — e.g. `& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Nikunj007bond/Nick-voice-control/main/install.ps1))) -InstallWispr`.)*
 
 ## 3. Check Wispr Flow Setup
-If `install.ps1` reports **Wispr Flow not detected**, tell the user to install it from `https://wisprflow.ai/` and sign in — Nick uses Wispr Flow's default hands-free trigger (`Ctrl + Win + Space`).
+If `install.ps1` reports **Wispr Flow not detected**, install it with `winget`:
+
+```powershell
+winget install --id XP88W11PJ2V0T8 --source msstore --accept-package-agreements --accept-source-agreements
+```
+
+Or have the user download it from `https://wisprflow.ai/` and sign in — Nick uses Wispr Flow's default hands-free trigger (`Ctrl + Win + Space`).
 
 ## 4. Verify Installation
-- Check `Get-Process -Name Nick` is running *(if your agent shell kills child processes on exit, re-launch with `explorer.exe "$env:LOCALAPPDATA\Programs\Nick\Nick.exe"`)*.
-- Confirm `%LOCALAPPDATA%\Nick\nick.log` exists and shows `Status: Listening for "nick"` (first launch takes ~20–30 seconds to download the offline Vosk model).
+- Check `Get-Process -Name Nick` is running.
+- Confirm `%LOCALAPPDATA%\Nick\nick.log` shows `Status: Listening for "nick"` (first launch on a fresh PC takes ~20–30 seconds to download the ~40 MB offline Vosk model).
 
 ## 5. Give the User a 4-Line Quick Start
 Tell the user:
